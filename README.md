@@ -1,10 +1,11 @@
 # TradeGuard 🛡️
 
 > **Plug-and-play LLM risk management module for autonomous trading bots**
+> 🚧 **Concept / design document** — the code for this project is not published yet. This README describes the target design.
 
 [![Python](https://img.shields.io/badge/Python-3.12-3572A5?style=flat-square)](https://python.org)
 [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
-[![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square)]()
+[![Status](https://img.shields.io/badge/Status-Design_stage-yellow?style=flat-square)]()
 
 TradeGuard is a drop-in risk management layer for Python trading bots. Three protection layers: LLM pre-trade filter, dynamic sizing by risk profile, and automatic circuit-breaker on drawdown. Fail-open by design.
 
